@@ -1,0 +1,91 @@
+{
+    "couple": {
+        "groom": {
+            "name": "Ahmad",
+            "fullName": "Ahmad Fauzan",
+            "family": "Putra Kedua dari Keluarga",
+            "parents": "Bpk. Budi Santoso & Ibu Sri Rahayu",
+            "image": "groom/peter-andi-UpNyQmFY--4-unsplash.jpg"
+        },
+        "bride": {
+            "name": "Siti",
+            "fullName": "Siti Rahmawati",
+            "family": "Putri Kedua dari Keluarga",
+            "parents": "Bpk. Hendra Wijaya & Ibu Dewi Lestari",
+            "image": "bride/bruno-cervera-AlI7VzNDlCU-unsplash.jpg"
+        }
+    },
+    "event": {
+        "date": "2026-02-07T11:00:00",
+        "akad": {
+            "day": "SABTU",
+            "date": "07 Februari 2026",
+            "time": "08:00 WIB - 10:00 WIB",
+            "venue": "Gedung Serbaguna Sejahtera",
+            "address": "Jl. Melati Indah No.1, RT.001/RW.001, Kelurahan Makmur, Kecamatan Sejahtera, Kota Sample, Jawa Barat 10000",
+            "map_url": "https://maps.app.goo.gl/XXXXXXXXXXXXXXXX"
+        },
+        "resepsi": {
+            "day": "SABTU",
+            "date": "07 Februari 2026",
+            "time": "11:00 WIB - 13:00 WIB",
+            "datetime": "2026-02-07T11:00:00",
+            "end_datetime": "2026-02-07T13:00:00",
+            "venue": "Gedung Serbaguna Sejahtera",
+            "address": "Jl. Melati Indah No.1, RT.001/RW.001, Kelurahan Makmur, Kecamatan Sejahtera, Kota Sample, Jawa Barat 10000",
+            "map_url": "https://maps.app.goo.gl/XXXXXXXXXXXXXXXX"
+        }
+    },
+    "story": [
+        {
+            "year": "2018",
+            "title": "Awal Kisah",
+            "description": "Di tahun 2018, kami pertama kali dipertemukan dalam sebuah kegiatan kampus. Berawal dari perkenalan singkat sebagai sesama mahasiswa, lalu masing-masing melanjutkan perjalanan hidup."
+        },
+        {
+            "year": "2021",
+            "title": "Saling Mengenal",
+            "description": "Beberapa tahun berselang, obrolan sederhana kembali terjalin di sebuah grup komunitas. Dari percakapan ringan, tumbuh rasa saling memahami dan menghargai satu sama lain."
+        },
+        {
+            "year": "2024",
+            "title": "Janji Setia",
+            "description": "Dengan hati yang mantap dan niat yang tulus, kami memilih untuk melangkah ke tahap yang lebih serius. Sebuah lamaran menjadi penanda janji untuk berjalan bersama menuju masa depan."
+        },
+        {
+            "year": "2025",
+            "title": "Awal Selamanya",
+            "description": "Kini, dengan doa dan restu keluarga yang mengiringi, kami melangkah ke jenjang pernikahan. Sebuah awal dari perjalanan selamanya yang akan kami tempuh bersama dalam cinta dan kesetiaan."
+        }
+    ],
+    "gallery": [
+        "gallery/blake-verdoorn-cssvEZacHvQ-unsplash.jpg",
+        "gallery/casey-horner-4rDCa5hBlCs-unsplash.jpg",
+        "gallery/clement-m-igX2deuD9lc-unsplash.jpg",
+        "gallery/damiano-baschiera-d4feocYfzAM-unsplash.jpg",
+        "gallery/daniela-kokina-hOhlYhAiizc-unsplash.jpg",
+        "gallery/mourad-saadi-GyDktTa0Nmw-unsplash.jpg"
+    ],
+    "gifts": [
+        {
+            "bank": "BCA",
+            "accountHolder": "Ahmad Fauzan",
+            "accountNumber": "1234567890"
+        },
+        {
+            "bank": "MANDIRI",
+            "accountHolder": "Siti Rahmawati",
+            "accountNumber": "0987654321"
+        }
+    ],
+    "media": {
+        "background_video": "bg_video/1409899-sd_640_360_25fps.mp4",
+        "background_image_fallback": "https://picsum.photos/1920/1080?blur=2",
+        "cover_image": "https://picsum.photos/1920/1080",
+        "audio": "bg_audio/kaazoom-forever-starts-today-a-wedding-song-384989 (mp3cut.net).mp3"
+    },
+    "verse": {
+        "text": "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya.",
+        "source": "QS. Ar-Rum: 21"
+    }
+}
